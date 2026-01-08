@@ -1,0 +1,7 @@
+{
+  "name": "STL AR Viewer",
+  "description": "Upload a 3D model in STL format and place it in your world using Augmented Reality. Point your camera at a surface and tap to place the model.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
